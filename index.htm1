@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى هالة ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:linear-gradient(-45deg,#ff4d6d,#ff758f,#ff8fab,#ffc2d1);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+    color:white;
+    overflow-x:hidden;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.login{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.login h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+input{
+    padding:12px;
+    border:none;
+    border-radius:15px;
+    width:250px;
+    text-align:center;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:white;
+    color:#ff4d6d;
+    font-weight:bold;
+    font-size:16px;
+}
+
+#site{
+    display:none;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:1.3rem;
+}
+
+.section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:25px;
+    margin:20px 0;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.quote{
+    text-align:center;
+    font-size:1.4rem;
+    margin-top:15px;
+}
+
+.love-list p{
+    margin:15px 0;
+    font-size:1.2rem;
+}
+
+.final{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.final button{
+    background:#fff;
+}
+
+.secret{
+    display:none;
+    margin-top:25px;
+    font-size:1.4rem;
+}
+
+.heart{
+    position:fixed;
+    top:-10px;
+    color:white;
+    animation:fall linear forwards;
+    z-index:999;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login" id="login">
+    <h1>❤️ إلى هالة ❤️</h1>
+    <p>ادخلي كلمة السر يا أجمل بنت في الدنيا</p>
+
+    <input type="password" id="pass" placeholder="كلمة السر">
+    <button onclick="login()">دخول</button>
+</div>
+
+<div id="site">
+
+<section class="hero">
+    <div>
+        <h1>هالة ❤️</h1>
+        <p>
+            يمكن الكلمات قليلة...
+            لكن وجودك في حياتي أجمل حاجة حصلتلي.
+        </p>
+    </div>
+</section>
+
+<div class="section">
+
+<div class="card">
+    <h2>رسالة من محمد ❤️</h2>
+
+    <div class="love-list">
+        <p>بحبك بكل تفاصيلك.</p>
+        <p>بعشق ضحكتك وصوتك وكلامك.</p>
+        <p>انتي الأمان اللي بدور عليه.</p>
+        <p>انتي عوض ربنا ليا عن حاجات كتير.</p>
+        <p>كل يوم معاكي بيبقى أحلى من اللي قبله.</p>
+        <p>لو رجع بيا الزمن ألف مرة هختارك أنتي كل مرة.</p>
+        <p>وجودك بيطمن قلبي مهما الدنيا اتغيرت.</p>
+    </div>
+</div>
+
+<div class="card">
+    <h2>ذكرياتنا ❤️</h2>
+
+    <div class="gallery">
+
+        <div>
+            <img src="photo1.jpg">
+            <div class="quote">
+                بحبك أكتر من أي كلام ممكن يتقال.
+            </div>
+        </div>
+
+        <div>
+            <img src="photo2.jpg">
+            <div class="quote">
+                انتي أجمل صدفة وأجمل نعمة في حياتي.
+            </div>
+        </div>
+
+        <div>
+            <img src="photo3.jpg">
+            <div class="quote">
+                قلبي اختارك ومش عايز غيرك.
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="card">
+    <h2>كلمة ليكي ❤️</h2>
+
+    <p style="font-size:1.3rem; line-height:2;">
+        يا هالة...
+        يمكن مزعل بعض أو مختلفين أوقات،
+        لكن الحقيقة الوحيدة الثابتة إن مكانك في قلبي كبير،
+        وإني ممتن لكل لحظة جمعِتنا،
+        وإن وجودك في حياتي نعمة بدعي ربنا تدوم.
+    </p>
+</div>
+
+</div>
+
+<div class="final">
+    <h2>رسالة سرية ❤️</h2>
+
+    <button onclick="showSecret()">
+        افتحي قلبي
+    </button>
+
+    <div class="secret" id="secret">
+        يا هالة...
+        بحبك،
+        وبحب تفاصيلك،
+        وبحب الأيام اللي بتكوني فيها معايا،
+        وربنا يخليكي ليا وما يحرمنيش منك أبداً ❤️
+        <br><br>
+        — محمد ❤️
+    </div>
+</div>
+
+</div>
+
+<script>
+
+function login(){
+    let pass = document.getElementById("pass").value;
+
+    if(pass === "فتاتي"){
+        document.getElementById("login").style.display="none";
+        document.getElementById("site").style.display="block";
+    }else{
+        alert("كلمة السر غير صحيحة ❤️");
+    }
+}
+
+function showSecret(){
+    document.getElementById("secret").style.display="block";
+}
+
+setInterval(()=>{
+    let heart=document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(20+Math.random()*20)+"px";
+    heart.style.animationDuration=(4+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },9000);
+
+},300);
+
+</script>
+
+</body>
+</html>
